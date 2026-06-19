@@ -1,12 +1,13 @@
 ## Hi ther# 👋 Hi, I’m Mahima Patel  
-### 🚀 Data Scientist | Python Developer | AI/ML Intern  
+### 🚀 Data Analyst | Aspiring  Data Scientist |  
 
 Welcome to my GitHub portfolio!  
-I’m passionate about building intelligent solutions that combine **data science, automation, and AI** to solve real-world problems.  
+I’m passionate about building intelligent solutions that combine ** data analysis data science, automation, and AI** to solve real-world problems.  
 
 ---
 
-## 💼 Featured Projects
+## 💼 Featured Projects / 
+Note : Assisted in Data cleaning , Data Exploration and EDA ,  Finding Insight 
 
 | Project | Description | Tech Stack |
 |----------|--------------|-------------|
@@ -21,17 +22,17 @@ I’m passionate about building intelligent solutions that combine **data scienc
 
 ## 🧠 Skills & Tools
 
-**Languages:** Python, SQL, HTML  
+**Languages:** Python, SQL,   
 **Libraries:** Pandas, NumPy, Scikit-learn, TensorFlow, Matplotlib, Seaborn  
-**AI Tools:** LangChain, RAG, OpenAI API  
-**Frameworks:** Streamlit, FastAPI, PyQt  
+
+**Frameworks: PyQt  
 **Other Tools:** Git, Jupyter Notebook, VS Code  
 
 ---
 
 ## 🏆 Highlights
 - 🌱 Completed internship at **Labmantix**  
-- 📊 Built multiple AI & ML projects from scratch  
+- 📊 Assisted as a Data Analyst in multiple AI & ML projects from scratch  
 - 💬 Currently pursuing **Data Science program at AlmaBetter**  
 - 💡 Exploring **freelancing and automation projects**  
 
@@ -47,17 +48,4 @@ I’m passionate about building intelligent solutions that combine **data scienc
 ⭐ *“Turning data into intelligence — one project at a time.”*
 e 👋
 
-<!--
-**mahima-patel-ui/mahima-patel-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
